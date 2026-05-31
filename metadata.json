@@ -1,0 +1,6 @@
+{
+  "name": "Погода",
+  "description": "Красивое и функциональное приложение погоды с виджетом, уведомлениями об изменениях, поддержкой геолокации и темной темой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
